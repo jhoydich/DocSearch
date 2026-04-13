@@ -1,0 +1,8 @@
+/.claude/
+/bert/
+/frontend/dist/
+/frontend/node_modules/
+/data/documents.db
+/.idea/DocumentSearch.iml
+/.idea/modules.xml
+/.idea/vcs.xml
